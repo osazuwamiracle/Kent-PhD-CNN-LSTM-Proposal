@@ -77,6 +77,6 @@ PhD applicant in Cyber Security with MSc Computer Science (Merit, 61.00%) and 17
 ## Referees
 
 1. **Prof. Frank I. Amadin** — Professor of Computer Science, University of Benin — frankamadin@uniben.edu — +234 805 572 1312
-2. **Prof. Kingsley Obahiagbon** — Dean, Faculty of Computing, Benson Idahosa University — kobahiagbon@biu.edu.ng — +234 813 113 0870
+2. **Prof. Kingsley Obahiagbon** — Dean, Faculty of Computing, Benson Idahosa University — kobahiagbon@biu.edu.ng — +234 813 113 0870.
 
 https://orcid.org/0009-0005-9664-9764
