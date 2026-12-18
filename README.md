@@ -1,5 +1,6 @@
 # Kent-PhD-CNN-LSTM-Proposal
 
+ORCID: https://orcid.org/0009-0005-9664-9764
 **An AI-Driven Integrated Framework for Phishing Detection and Network Intrusion Prevention in Enterprise Systems Using a Generalizable Hybrid CNN-LSTM Model**
 
 PhD Proposal for University of Kent GTA Scholarship FN15COMPGR01 — Application ID: T2611-16433
@@ -77,3 +78,5 @@ PhD applicant in Cyber Security with MSc Computer Science (Merit, 61.00%) and 17
 
 1. **Prof. Frank I. Amadin** — Professor of Computer Science, University of Benin — frankamadin@uniben.edu — +234 805 572 1312
 2. **Prof. Kingsley Obahiagbon** — Dean, Faculty of Computing, Benson Idahosa University — kobahiagbon@biu.edu.ng — +234 813 113 0870
+
+https://orcid.org/0009-0005-9664-9764
