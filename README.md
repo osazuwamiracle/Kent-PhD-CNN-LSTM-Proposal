@@ -1,5 +1,5 @@
 # Kent-PhD-CNN-LSTM-Proposal
-https://orcid.org/0009-0005-9664-9764
+https://orcid.org/0009-0008-1096-0315
 
 **An AI-Driven Integrated Framework for Phishing Detection and Network Intrusion Prevention in Enterprise Systems Using a Generalizable Hybrid CNN-LSTM Model**
 
@@ -16,8 +16,7 @@ Benin City, Edo State, Nigeria
 Email: nicholasokunwe@gmail.com
 GitHub: https://github.com/osazuwamiracle
 LinkedIn: https://www.linkedin.com/in/nicholas-okunwe/
-ORCID: [Paste your ORCID link here]
-
+ORCID: https://orcid.org/0009-0008-1096-0315
 ## Profile
 
 PhD applicant in Cyber Security with MSc Computer Science (Merit, 61.00%) and 17+ years teaching Computer Science, including service as Head of Department. Built Network Scanner & Firewall Checker (Python, Scapy, Nmap) as foundation for proposed PhD on AI-driven phishing detection and network intrusion prevention using a generalizable hybrid CNN-LSTM model. Holds PGDE (Upper Credit, 2010), Member of IAENG, and Graduate Member of Nigerian Institute of Management (Chartered).
